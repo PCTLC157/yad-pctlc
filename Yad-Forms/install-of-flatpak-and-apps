@@ -39,8 +39,14 @@ yad --form \
 --field="Kdenlive Flatpak Uninstall!/usr/bin/Yad/kdenlive.svg!":fbtn "gnome-terminal -e '/usr/bin/Yad/Flatpak-Scripts/rem-kdenlive-flatpak.sh'" \
 --field="LibreOffice Flatpak Install!/usr/bin/Yad/libreoffice-base.svg!":fbtn "gnome-terminal -e '/usr/bin/Yad/Flatpak-Scripts/libreoffice-flatpak.sh'" \
 --field="LibreOffice Flatpak Uninstall!/usr/bin/Yad/libreoffice-base.svg!":fbtn "gnome-terminal -e '/usr/bin/Yad/Flatpak-Scripts/rem-libreoffice-flatpak.sh'" \
+--field="MuseAmp Flatpak Install!/usr/bin/Yad/museamp.svg!":fbtn "gnome-terminal -e '/usr/bin/Yad/Flatpak-Scripts/museamp-flatpak.sh'" \
+--field="MuseAmp Flatpak Uninstall!/usr/bin/Yad/museamp.svg!":fbtn "gnome-terminal -e '/usr/bin/Yad/Flatpak-Scripts/rem-museamp-flatpak.sh'" \
 --field="OBS Studio Flatpak Install!/usr/bin/Yad/obs.svg!":fbtn "gnome-terminal -e '/usr/bin/Yad/Flatpak-Scripts/obstudio-flatpak.sh'" \
 --field="OBS Studio Flatpak Uninstall!/usr/bin/Yad/obs.svg!":fbtn "gnome-terminal -e '/usr/bin/Yad/Flatpak-Scripts/rem-obstudio-flatpak.sh'" \
+--field="Popsicle Flatpak Install!/usr/bin/Yad/popsicle.svg!":fbtn "gnome-terminal -e '/usr/bin/Yad/Flatpak-Scripts/popsicle-flatpak.sh'" \
+--field="Popsicle Flatpak Uninstall!/usr/bin/Yad/popsicle.svg!":fbtn "gnome-terminal -e '/usr/bin/Yad/Flatpak-Scripts/rem-popsicle-flatpak.sh'" \
+--field="Rclone Manager Flatpak Install!/usr/bin/Yad/rclone-manager.svg!":fbtn "gnome-terminal -e '/usr/bin/Yad/Flatpak-Scripts/rclone-manager-flatpak.sh'" \
+--field="Rclone Manager Flatpak Uninstall!/usr/bin/Yad/rclone-manager.svg!":fbtn "gnome-terminal -e '/usr/bin/Yad/Flatpak-Scripts/rem-rclone-manager-flatpak.sh'" \
 --field="Signal Flatpak Install!/usr/bin/Yad/signal-desktop.svg!":fbtn "gnome-terminal -e '/usr/bin/Yad/Flatpak-Scripts/signal-flatpak.sh'" \
 --field="Signal Flatpak Uninstall!/usr/bin/Yad/signal-desktop.svg!":fbtn "gnome-terminal -e '/usr/bin/Yad/Flatpak-Scripts/rem-signal-flatpak.sh'" \
 --field="Telegram Flatpak Install!/usr/bin/Yad/telegram.svg!":fbtn "gnome-terminal -e '/usr/bin/Yad/Flatpak-Scripts/telegram-flatpak.sh'" \
